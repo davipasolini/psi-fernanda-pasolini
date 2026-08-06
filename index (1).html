@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PSI Fernanda Pasolini · Estúdio de Posts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TELA DE SENHA -->
+<div id="gate" class="gate">
+  <div class="gate-card">
+    <div class="breath"></div>
+    <p class="love-note">Te amo, mãe. — feito por Davi Pasolini 💚</p>
+    <h1>PSI Fernanda Pasolini</h1>
+    <p class="sub">Estúdio de Posts — espaço particular para preparar suas publicações.</p>
+    <input type="password" id="password" placeholder="Senha" autocomplete="off">
+    <button id="enter-btn">Entrar</button>
+    <p id="gate-error" class="error"></p>
+  </div>
+</div>
+
+<!-- APP -->
+<div id="app" class="app hidden">
+  <header class="topbar">
+    <span class="eyebrow">PSI Fernanda Pasolini</span>
+    <button id="logout-btn" class="ghost-btn">Sair</button>
+  </header>
+
+  <main class="layout">
+    <section class="panel form-panel">
+      <h2>O que vamos preparar hoje?</h2>
+
+      <label for="tema">Tema do post</label>
+      <textarea id="tema" rows="3" placeholder="Ex: ansiedade antecipatória no trabalho, como lidar com procrastinação, limites em relacionamentos..."></textarea>
+
+      <label for="tom">Tom da comunicação</label>
+      <select id="tom">
+        <option value="acolhedor e didático">Acolhedor e didático</option>
+        <option value="direto e prático">Direto e prático</option>
+        <option value="reflexivo e poético">Reflexivo e poético</option>
+        <option value="leve e bem-humorado">Leve e bem-humorado</option>
+      </select>
+
+      <label for="formato">Formato do post</label>
+      <select id="formato">
+        <option value="carrossel educativo">Carrossel educativo</option>
+        <option value="post único com frase de efeito">Post único com frase de efeito</option>
+        <option value="reflexão pessoal / storytelling">Reflexão pessoal / storytelling</option>
+        <option value="dica prática em lista">Dica prática em lista</option>
+      </select>
+
+      <div class="btn-row">
+        <button id="gen-ideas-btn" class="primary-btn">Gerar ideias e legenda</button>
+        <button id="gen-image-btn" class="secondary-btn">Gerar imagem</button>
+      </div>
+
+      <p id="form-status" class="status"></p>
+    </section>
+
+    <section class="panel result-panel">
+      <h2>Resultado</h2>
+
+      <div id="ideas-result" class="result-block hidden">
+        <h3>Legenda sugerida</h3>
+        <pre id="ideas-text"></pre>
+        <button id="copy-btn" class="ghost-btn small">Copiar texto</button>
+      </div>
+
+      <div id="image-result" class="result-block hidden">
+        <h3>Imagem sugerida</h3>
+        <img id="generated-image" alt="Imagem gerada para o post">
+        <a id="download-btn" class="ghost-btn small" download="post.png">Baixar imagem</a>
+      </div>
+
+      <div id="empty-state" class="empty-state">
+        <p>Preencha o tema ao lado e escolha o que gerar primeiro.</p>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
